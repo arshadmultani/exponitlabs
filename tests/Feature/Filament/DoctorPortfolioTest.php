@@ -412,5 +412,5 @@ it('positions the log revenue action as the first column with Log label', functi
 
     $action = $table->getAction('logDoctorRevenue');
     expect($action)->not->toBeNull()
-        ->and($action->getLabel())->toBe('Log');
+        ->and($action->getLabel())->toBe('Log ₹');
 });

@@ -108,6 +108,12 @@ class FestivalsCalendar extends Page
     protected function getHeaderActions(): array
     {
         return [
+            Action::make('bulkWhatsAppGreetings')
+                ->label('WhatsApp Bulk Greetings')
+                ->icon(Heroicon::ChatBubbleLeftRight)
+                ->color('success')
+                ->url(route('filament.console.pages.whatsapp-bulk-greetings')),
+
             ActionGroup::make([
                 Action::make('createFestival')
                     ->label('Add Festival')

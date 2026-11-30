@@ -103,6 +103,15 @@ class DoctorsTable
             ])
             ->toolbarActions([
                 BulkActionGroup::make([
+                    BulkAction::make('sendWhatsAppGreetings')
+                        ->label('Send WhatsApp Greetings')
+                        ->icon(Heroicon::ChatBubbleLeftRight)
+                        ->color('success')
+                        ->action(function (Collection $records) {
+                            $ids = $records->pluck('id')->implode(',');
+
+                            return redirect()->route('filament.console.pages.whatsapp-bulk-greetings', ['doctors' => $ids]);
+                        }),
                     BulkAction::make('exportSelected')
                         ->label('Export Selected (CSV)')
                         ->icon(Heroicon::ArrowDownTray)

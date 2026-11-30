@@ -9,8 +9,16 @@ import { drawSpotlightCard } from './spotlight.js';
 import { drawMemoryCard } from './memory.js';
 import { drawWishingCard } from './wishing.js';
 import { drawCelebrationCard } from './celebration.js';
+import { drawDhanterasCard, DHANTERAS_THEME } from './dhanteras.js';
 
 export const IMAGE_TEMPLATES = [
+  {
+    id: 'dhanteras',
+    name: 'Dhanteras Festival Greeting',
+    description: 'Auspicious Dhanteras gold & diya design with custom doctor greeting',
+    badge: 'Festive',
+    icon: 'sparkles'
+  },
   {
     id: 'executive',
     name: 'Executive Dual-Profile',
@@ -50,6 +58,7 @@ export const IMAGE_TEMPLATES = [
 
 // Card rendering dispatch table
 const CARD_RENDERERS = {
+  dhanteras: drawDhanterasCard,
   executive: drawExecutiveCard,
   spotlight: drawSpotlightCard,
   memory: drawMemoryCard,
@@ -131,3 +140,4 @@ export { drawSpotlightCard } from './spotlight.js';
 export { drawMemoryCard } from './memory.js';
 export { drawWishingCard } from './wishing.js';
 export { drawCelebrationCard } from './celebration.js';
+export { drawDhanterasCard, DHANTERAS_THEME } from './dhanteras.js';
