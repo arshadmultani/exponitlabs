@@ -25,6 +25,7 @@ New features and architectural refactors designed with `/egm-draft` and reviewed
 | [doctor_portfolio.md](./doctor_portfolio.md) | Admin Console (`/console/doctor-portfolio`) | Implemented (Verified) | Exponit Labs Core Architecture |
 | [doctor_cadence.md](./doctor_cadence.md) | Admin Console (`/console/doctor-cadence`) | Approved (Ready for Implementation) | Exponit Labs Core Architecture |
 | [festival_calendar.md](./festival_calendar.md) | Filament Admin (`/console/festivals`) & Field App (`/elos`) | Implemented (Verified) | Exponit Labs Core Architecture |
+| [business_calculator.md](./business_calculator.md) | Admin Console (`/console/business-calculator`) | Implemented (Verified) | Exponit Labs Engineering |
 | [concepts_brief.md](./concepts_brief.md) | Festival & Observance Calendar Engine | Concept Brief Aligned | EGM Brainstorm |
 
 

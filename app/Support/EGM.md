@@ -13,6 +13,7 @@ Shared domain helpers, pure-PHP generators, pricing calculators, Markdown twins,
   - `generate(): string`, `generateFull(): string`, `saveToDisk(?string $dir = null): void`.
 - `App\Support\MarkdownTwin`: Renders clean Markdown twin representations of public marketing pages.
 - `App\Support\PricingCalculator`: Evaluates multi-tier distributor, stockist, and retail pricing margins, schemes, GST, and net profit structures.
+- `App\Support\ActivitySchemeCalculator`: Computes promotional activity scheme volumes, GST billing totals, landed stock cost, net profit, and KPI multiples (`defaults()`, `compute()`).
 
 ## Invariants
 - `Qr` runs offline in pure PHP without invoking third-party generation APIs.
